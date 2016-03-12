@@ -32,12 +32,22 @@ Dat-Gui.js
 ### Project Description ###
 
 A 3D checker-board is created and a coin is placed on the board in a random position. Each cell in the checker board
-has any one of the up, down, left and right directions on it. The coin will as per the direction on the cell in which 
+has any one of the up, down, left and right directions on it. The coin will move as per the direction on the cell in which 
 it resides.
 
-The coin stop when it falls off from the board or it ends in a loop/cycle.
+The coin stops when it falls off from the board or it ends in a loop/cycle.
 
 Sample video of the link:
 ![Sample output GIF](https://zippy.gfycat.com/PlayfulGlumIndianelephant.gif)
 
 ### Installation ###
+Windows:
+```
+1. Intall node.js
+In cmd prompt:
+1. node -v
+2. npm -v
+3. npm init
+4. npm i electron-prebuilt --save-dev
+5. node_modules\.bin\electron project_dir
+```
