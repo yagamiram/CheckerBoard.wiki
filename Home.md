@@ -40,7 +40,7 @@ The coin stops when it falls off from the board or it ends in a loop/cycle.
 Sample video of the link:
 ![Sample output GIF](https://zippy.gfycat.com/PlayfulGlumIndianelephant.gif)
 
-### Installation ###
+### Installation and how to run the project###
 Windows:
 ```
 1. Intall node.js
@@ -51,3 +51,16 @@ In cmd prompt:
 4. npm i electron-prebuilt --save-dev
 5. node_modules\.bin\electron project_dir
 ```
+### Features in the Project ###
+360 rotation of the 3D checker board.
+Camera zoom's in and out with respect to mouse scrolling.
+Can stop/pause the game at any point of time
+Can restart/re-size the game at any point of time
+
+### Requirements ###
+WebGL
+
+### Base Condition ###
+The project runs in 8x8 checker board by default.
+### NOTE ###
+The project doesn't run if rows aren't same as columns.
