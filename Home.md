@@ -38,5 +38,5 @@ it resides.
 The coin stop when it falls off from the board or it ends in a loop/cycle.
 
 Sample video of the link:
-![Sample output GIF](http://giphy.com/gifs/3d-checker-board-3o7abkCpgJBnTcMm4g)
-
+![Sample output GIF](http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif)
+![Bilby Stampede](http://example.com/images/logo.png)
