@@ -39,4 +39,5 @@ The coin stop when it falls off from the board or it ends in a loop/cycle.
 
 Sample video of the link:
 ![Sample output GIF](https://zippy.gfycat.com/PlayfulGlumIndianelephant.gif)
-![Bilby Stampede](http://example.com/images/logo.png)
+
+### Installation ###
